@@ -469,3 +469,4 @@ The application supports running multiple cursor instances simultaneously, each 
 - Each cursor instance gets its own test database
 - Test databases are named `test_local_newsifier_<cursor_id>`
 - Tests are automatically isolated between cursor instances
+a
